@@ -1,0 +1,8 @@
+{
+  "id": "disk-cleaner",
+  "name": "Linux-Monitor Cleaner",
+  "version": "1.0.0",
+  "category": "Stockage",
+  "description": "Analyse votre disque, explique ce qui peut être supprimé sans risque (caches APT, journaux, /tmp, Docker inutilisé) et libère de l'espace en 1 clic.",
+  "repo": "Tools-Linux/Linux-Monitor-Cleaner"
+}
