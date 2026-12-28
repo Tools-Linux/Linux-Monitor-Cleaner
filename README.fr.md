@@ -18,3 +18,5 @@ Les contributions sont les bienvenues ! Consultez [CONTRIBUTING.md](CONTRIBUTING
 ## Licence
 
 Licence MIT — voir [LICENSE](LICENSE).
+
+Copyright © 2026 **Tools-Linux**.
